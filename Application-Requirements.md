@@ -23,7 +23,10 @@ Shall conform with OGCAPI-Processes
 # Requirements
 
 Offer all functionality of https://gitlab.com/ags-data-format-wg/ags-python-library CLI
-Match https://gitlab.com/ags-data-format-wg/ags-checker-desktop-app & https://gitlab.com/RogerChandler/ags-validator-excel-add-in functionality
+
+Match 
+* Desktop - https://gitlab.com/ags-data-format-wg/ags-checker-desktop-app 
+* Excel Add In - https://gitlab.com/RogerChandler/ags-validator-excel-add-in functionality
 
 ![AGS Desktop](https://github.com/BritishGeologicalSurvey/AGS-Validator/blob/main/agsdesktop.JPG?raw=true)
 

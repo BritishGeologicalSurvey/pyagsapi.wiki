@@ -25,6 +25,8 @@ Shall conform with OGCAPI-Processes
 Offer all functionality of https://gitlab.com/ags-data-format-wg/ags-python-library CLI
 Match https://gitlab.com/ags-data-format-wg/ags-checker-desktop-app & https://gitlab.com/RogerChandler/ags-validator-excel-add-in functionality
 
+![AGS Desktop](https://github.com/BritishGeologicalSurvey/AGS-Validator/blob/main/agsdesktop.JPG?raw=true)
+
 Upload AGS file / batch of files
 Validate those files with print out of validation
 Conversion of AGS to xlsx and xlsx to AGS

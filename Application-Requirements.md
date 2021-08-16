@@ -69,8 +69,6 @@ They’ve highlighted a few rules they’d like to see in the AGS Validator/The 
 * Translated codes - All codes used should be present in ABBR.
 * Numerical values - Although text can be stored in all AGS fields, this is not always appropriate for values relating to units, so these should contain numbers with remarks in a remarks field, if required.
 * Lithostratigraphy Codes - Lithostratigraphy should be recorded as a BGS Lexicon code in GEOL_BGS. It should not just be recorded as part of the GEOL_DESC text.
-* Null means null
-
-Where there is no value the field should be null; it should not be padded out with zeros as this may affect statistical analysis.
+* Null means null - Where there is no value the field should be null; it should not be padded out with zeros as this may affect statistical analysis.
 
 

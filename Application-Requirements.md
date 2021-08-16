@@ -36,6 +36,30 @@ Conversion of AGS to xlsx and xlsx to AGS
 
 GUI Able to be reskinned simply - COPY .html & .css in the dockerfile 
 
+### BGS Rules
+
+They’ve highlighted a few rules they’d like to see in the AGS Validator/The AGS standard if not already (they’ve not had chance to look at the code yet), mainly as they’re required for our data centre use case and they’d like to see the official AGS validator integrated as part of our own workflows. 
+ 
+1.	basic formatting: number of columns must match number of column headers
+2.	groups must include PROJ, LOCA or HOLE, ABBR, TYPE, UNITS (and GEOL for BGS)
+3.	FILE is required if the AGS file is submitted with other supporting non-AGS files
+4.	DICT is required if any user defined groups or headings are present, otherwise only standard/default settings are used
+1.	BGS system populates DICT with standard/default terms if no user defined groups are present. 
+5.	LOCA/HOLE file must contain a minimum of 75 per cent valid coordinates
+1.	If it doesn’t, doesn’t mean we won’t take it, but we would want to check with the submitter why it doesn’t
+6.	the spatial referencing sytem or projection format should be specified in LOCA_GREF, LOCA_LREF or LOCA_LLZ columns (or HOLE equivalent)
+7.	OSGB coordinates should be in the LOCA_NATE and LOCA_NATN columns(or HOLE equivalent)
+8.	local grid reference coordinates should be in the LOCA_LOCX and LOCA_LOCY columns(or HOLE equivalent)
+9.	LAT/LON coordinates should be in the LOCA_LAT and LOCA_LON columns(or HOLE equivalent)
+10.	local coordinates should not be duplicated in the OSGB columns as this would indicate they have not been converted
+1.	If this case the BGS ingestion removes the co-ords from the OSGB columns and assumes local grid 
+2.	If OSGB and local cords are different they are assumed correct….
+3.	LOCA_NATE/N sometimes contain Irish Grid co-ords which is correct, but it will fail stage2 validation (inside UK+NI Boundary check)
+1.	In stage 2 validation these are copied to new columns and the OSGB co-ords are regenerated and inserted where possible (SW Ireland isn’t covered otherwise Lat/Long generated)  
+11.	Check inside GB/Ireland coastline
+12.	Check Test & Borehole ID’s match
+
+
 
 
 

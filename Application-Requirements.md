@@ -60,6 +60,17 @@ They’ve highlighted a few rules they’d like to see in the AGS Validator/The 
 12.	Check Test & Borehole ID’s match
 
 
+Format - Correct formatting containing no comma or quote errors, which may prevent the file from being processed automatically.
+Coordinates - Coordinates should be provided for all boreholes in British National Grid.
+Key fields - All key fields must appear in each group but may contain null data. Key fields are necessary to uniquely define the data.
+No orphan records - All records should relate to a parent sample or hole.
+No duplicate records - No duplicate records should be present as this breaks unique identifier rules.
+Complete information - Important but not mandatory fields should be populated, such as PROJ_CONT or PROJ_ID.
+Translated codes - All codes used should be present in ABBR.
+Numerical values - Although text can be stored in all AGS fields, this is not always appropriate for values relating to units, so these should contain numbers with remarks in a remarks field, if required.
+Lithostratigraphy Codes - Lithostratigraphy should be recorded as a BGS Lexicon code in GEOL_BGS. It should not just be recorded as part of the GEOL_DESC text.
+Null means null
 
+Where there is no value the field should be null; it should not be padded out with zeros as this may affect statistical analysis.
 
 

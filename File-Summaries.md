@@ -1,21 +1,21 @@
 # Pass
 
-* Pike Quarry 5.ags
-* Shottlegate.ags
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Pike Quarry 5.ags
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Shottlegate.ags
 
 # JSON - Internal Server Error. txt works!!!
 
-* wells relief bh.ags
-* Ings_Lane_Immingham
-* Gale Street Rochdale
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/wells relief bh.ags
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Ings_Lane_Immingham
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Gale Street Rochdale
 
 # Fail BGS Headers & AGS (No Dictionary & No Summary)
 
-* NEC2 84B Culvert Replacement
-* FormerBakeryLittleborough
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/NEC2 84B Culvert Replacement
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/FormerBakeryLittleborough
 
 # Fail AGS errors
 
-* 43370.ags
-* 161-41.ags
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/43370.ags
+* https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/161-41.ags
 

@@ -3,7 +3,7 @@
 * https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Pike Quarry 5.ags
 * https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Shottlegate.ags
 
-# JSON - Internal Server Error. txt works!!!
+# JSON response = Internal Server Error. .txt works!!!
 
 * https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/wells relief bh.ags
 * https://github.com/BritishGeologicalSurvey/pyagsapi/blob/main/test/files/real/Ings_Lane_Immingham
